@@ -1,6 +1,8 @@
+# Campus
 
 
-# VIM
+***
+# Vim
 
 
 ***
@@ -8,12 +10,23 @@
 
 
 ***
-# GIT
+# Git
 
 
 ***
-# 42 INTRANET
+# 42 Intranet
 
 
 ***
-# GITHUB
+# Remote
+
+
+***
+# Windows
+
+
+***
+# GitHub
+
+
+***
