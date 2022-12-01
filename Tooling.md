@@ -1,5 +1,6 @@
 # Campus
 
+## IMacs
 
 ***
 # Vim
@@ -22,6 +23,10 @@
 
 
 ***
+# Discord
+
+
+***
 # Windows
 
 
@@ -30,3 +35,4 @@
 
 
 ***
+# Digital Quality Of Life (QOL)
