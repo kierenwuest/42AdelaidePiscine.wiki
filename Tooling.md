@@ -6,7 +6,7 @@
 
 
 ***
-# VSCODE
+# VS Code
 
 
 ***
