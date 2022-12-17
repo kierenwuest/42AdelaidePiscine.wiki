@@ -82,7 +82,7 @@ Git his crucial for the managing of submission of projects. For the subjects and
 
 .gitignore file
 
-Understanding the HEAD -> master and origin/master concepts.
+Understanding the `HEAD->master` and `origin/master` concepts.
 
 With a good understanding of these commands the piscine will go swimmingly.
 
