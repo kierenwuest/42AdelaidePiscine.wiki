@@ -2,9 +2,9 @@
 ## Summary
 
 
-<details><summary>
-## Exercises
-</summary>
+
+## <details><summary>Exercises</summary>
+
 ### ex00
 
 
