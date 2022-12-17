@@ -20,24 +20,24 @@ Some of the defaults for programs need to be set up. The chrome browser can be a
 The idea here is that using Vim, is an editor which is built into terminal and this is also available during the exam. Although previously I was used to using VS. Code and all of the comfortable quality of life tools that can be plugged into it. This was a motivation to understand Vim and start getting familiar with the unique key commands to navigate it as a code editor. Eventually using them become second nature and it is an effective code editor for C.
 Vim can be configured, in a .vimrc file, found in the uses home directory. Certain preferences are retained when opening and closing the program. This is what I used below.
 
-syntax on
-set tabstop=4
-set shiftwidth=4
-set softtabstop=4
-set autoindent
-set smartindent
-set number
-Set mouse=n
-set list
-set listchars=space:·
-set listchars+=tab:--_
-set ruler
-set colorcolumn=80
-colorscheme zellner
-set background=dark
-set showmatch
-hi MatchParen cterm=bold ctermbg=none ctermfg=magenta
-hi SpecialKey ctermfg=DarkGray guifg=DarkGray`
+`syntax on`
+`set tabstop=4`
+`set shiftwidth=4`
+`set softtabstop=4`
+`set autoindent`
+`set smartindent`
+`set number`
+`Set mouse=n`
+`set list`
+`set listchars=space:·`
+`set listchars+=tab:--_`
+`set ruler`
+`set colorcolumn=80`
+`colorscheme zellner`
+`set background=dark`
+`set showmatch`
+`hi MatchParen cterm=bold ctermbg=none ctermfg=magenta`
+`hi SpecialKey ctermfg=DarkGray guifg=DarkGray`
 
 ***
 # VS Code
@@ -45,17 +45,17 @@ VS code is able to be used, and many students were using it. The drawback to usi
 
 ***
 # Git
-Get his crucial for the managing of submission of projects. For the subjects and for the exam. Understanding the essential get commands is imperative. There is not any merging of branches as each project is for the individual student, everything gets cloned and pushed into the main branch for that project. I found that I would utilise the most:
-Git clone.
-Get status
-Git add .
-Git commit -m "commit comment"
-Git push
-Git log
-Git ls-files
-Git pull/fetch
-Understanding the HEAD -> master and origin/master concepts.
+Git his crucial for the managing of submission of projects. For the subjects and for the exam. Understanding the essential get commands is imperative. There is not any merging of branches as each project is for the individual student, everything gets cloned and pushed into the main branch for that project. I found that I would utilise the most:
+`git clone.`
+`git status`
+`git add .`
+`git commit -m "commit comment"`
+`git push`
+`git log`
+`git ls-files`
+`git pull / git fetch`
 .gitignore file
+Understanding the HEAD -> master and origin/master concepts.
 
 With a good understanding of these commands the piscine will go swimmingly.
 
