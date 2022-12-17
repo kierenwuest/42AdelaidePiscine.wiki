@@ -2,9 +2,9 @@
 ## Summary
 
 
-
+<details><summary>
 ## Exercises
-
+</summary>
 ### ex00
 
 
@@ -42,6 +42,7 @@
 
 
 ***
+</details>
 # C01 
 ## Summary
 
