@@ -1,7 +1,7 @@
 # C00 
 ## Summary
 
-
+[code]https://github.com/kierenwuest/42AdelaidePiscine/blob/9d72c8f3df97764ecfe3d2eb5dc4fd7c4998de15/C04/ex04/ft_putnbr_base.c
 
 ## Exercises
 
