@@ -3,7 +3,7 @@
 
 
 
-## <details><summary>Exercises</summary>
+## Exercises
 
 ### ex00
 
