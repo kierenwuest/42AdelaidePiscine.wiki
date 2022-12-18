@@ -20,9 +20,11 @@ Some of the defaults for programs need to be set up. The chrome browser can be a
 The idea here is that using Vim, is an editor which is built into terminal and this is also available during the exam. Although previously I was used to using VS. Code and all of the comfortable quality of life tools that can be plugged into it. This was a motivation to understand Vim and start getting familiar with the unique key commands to navigate it as a code editor. Eventually using them become second nature and it is an effective code editor for C.
 Vim can be configured, in a .vimrc file, found in the uses home directory. Certain preferences are retained when opening and closing the program. This is what I used below.
 
-`syntax on`
+`syntax on` 
 
-`set tabstop=4`
+Essential for reading code
+
+`set tabstop=4` 
 
 `set shiftwidth=4`
 
@@ -32,9 +34,15 @@ Vim can be configured, in a .vimrc file, found in the uses home directory. Certa
 
 `set smartindent`
 
+These manage indentation
+
 `set number`
 
+This shows numbered lines
+
 `Set mouse=n`
+
+This allows mouse interaction of the cursor
 
 `set list`
 
@@ -42,13 +50,19 @@ Vim can be configured, in a .vimrc file, found in the uses home directory. Certa
 
 `set listchars+=tab:--_`
 
+These show whitespace and the listchars define what to show them as
+
 `set ruler`
 
 `set colorcolumn=80`
 
-`colorscheme zellner`
+These show a 80 char column in red to warn you when going to long of code lines for Norminette
+
+`colorscheme slate`
 
 `set background=dark`
+
+I like these colour settings
 
 `set showmatch`
 
@@ -56,6 +70,7 @@ Vim can be configured, in a .vimrc file, found in the uses home directory. Certa
 
 `hi SpecialKey ctermfg=DarkGray guifg=DarkGray`
 
+These highlight matching parenthesis in a easier to look at format. 
 
 ***
 # VS Code
