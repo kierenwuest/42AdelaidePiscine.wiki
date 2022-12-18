@@ -50,13 +50,15 @@ This allows mouse interaction of the cursor
 
 `set listchars+=tab:--_`
 
-These show whitespace and the listchars define what to show them as
+`hi SpecialKey ctermfg=DarkGray guifg=DarkGray`
+
+These show whitespaces and the listchars define what to show them as and what colour to make them
 
 `set ruler`
 
 `set colorcolumn=80`
 
-These show a 80 char column in red to warn you when going to long of code lines for Norminette
+These show a 80 char column in red to warn you when going too long in code lines, for Norminette.
 
 `colorscheme slate`
 
@@ -67,8 +69,6 @@ I like these colour settings
 `set showmatch`
 
 `hi MatchParen cterm=bold ctermbg=none ctermfg=magenta`
-
-`hi SpecialKey ctermfg=DarkGray guifg=DarkGray`
 
 These highlight matching parenthesis in a easier to look at format. 
 
