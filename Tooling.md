@@ -131,3 +131,7 @@ Using the terminal is quite prolific in the piscine. It's recommended to find an
 ***
 # PythonTutor
 Python tutor is a online tool that can be used with a setting change for the C language. This handy web application can receive pasted code and the code is then compiled and visualised on the screen. Many students utilise this tool to great learning effect, to see the code functioning line by line. This helps to understand things like increment, a variables in loops, pointers, arrays, and the memory of the stack and heap.
+
+***
+# ChatGPT
+Although I came across this as the piscine was ending I tried playing with it after my piscine. It is very useful when used as a virtual tutor. The temptation is there for people to use it to write code, although this is possible already in seeing other peoples code on GitHub. Essentially students need to be able to defend and describe the code to show they understand it. ChatGPT will be an essential development tool into the future and will help productivity and capability for production developers in a revolutionary way. Those that rely on it without learning from it will not grow.
