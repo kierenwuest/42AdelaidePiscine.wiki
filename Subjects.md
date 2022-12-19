@@ -1,43 +1,55 @@
 # C00 
 ## Summary
-
+The c00 subject covers the write function to print characters and integers to the output, as opposed to the commonly used printf function. It then progresses into counting functions which count through different combinations of characters and integers. Some of the catches in here are two iterate with loops and prevent duplications of characters in the requested exercises.
 
 ## Exercises
 
 ### ex00
+This exercise is a simple process of using the right function to print a character.
 
+You can use a loop in the main to test the function across a series of different characters based on their ASCII value.
 
 ***
 ### ex01
-
+This exercise extends the right function that you just made and should return the characters of the alphabet. Those characters can be defined as their representation in the ASCII table with single quotes, or you can even use the decimal acci value. A simple while loop can be used to iterate from 97 up to 122 for the alphabet in lowercase.
 
 ***
 ### ex02
-
+Here we do the same type of thing as the above exercise. Although we de-increment the loop to display the letters in reverse.
 
 ***
 ### ex03
-
+For this exercise we are asked to print numeral characters. Minerals in the ASCII table are not aligned with the character numbers so we can increment from 48 to 57.
 
 ***
 ### ex04
-
+In this exercise we create a Boolean type function that will identify whether a number is positive or negative and return an n or a P character. The trick here is to read the exercise closely and note that a zero should be displayed as positive.
 
 ***
 ### ex05
-
+This seems to be the first challenging piece of code that takes some figuring out. The exercise specifically states all different combination of three digit numbers, which means that numbers cannot be repeated in the combination of three.
+After some time wrestling with this. Take the note that the final number should be 789, this should give a clue to the end state of the counting mechanism.
+The counting mechanism I used was three while loops that are nested and increment. Each character value within the appropriate conditions, and using right functions to print out the characters. Duplication of digits can be prevented up the chain of while loops by setting the consecutive while loop variable to the one that it is nested in, plus one.
 
 ***
 ### ex06
+This exercise mixes things up a little bit by using a combination of two, two digit numbers. If you imagine a clock that went up to 99 for the left and the right side of the double digits. And this counter should increment like an odometer and also prevent from showing duplicates of characters. This introduces the usage of the division operator and the modulo operator.
 
+My first attempt at this resulted in the increment of two separate of functions of 0 to 99, but my code didn't have them relating to each other.
+
+After searching online I found a YouTuber which had solved the problem and talked through the idea in a way that may perfect sense and he even showed his code. After I broke down the code and wrote it myself and submitting for this one, I got a did not compile error. Which was looking back shows that I should have more deeply understood the functions and created it from my own devices. This is good learning experience in that even though you can see somebody who can write the code and explain it in a way. That seems perfectly fine. Although perhaps I don't actually perfectly understand it .... yet!
 
 ***
 ### ex07
-
+For this exercise, the premise of the instruction seems incredibly simple, although what is hidden is the way that the code manages the numbers that are the biggest integers either positive or negative.
+For your coat to manage this, I was not sure and I referred to the same YouTuber I referred to as above. I followed along and wrote the code in a way that I understood it. I could get the code to produce the results that the question was asking for. But it did not pass. So again, this is either a nuance issue in the Moulinette grading or what this person has done is just wrong. But from my perspective the results were showing how they should be shown.
+In working through this problem and trying to understand where it had gone wrong, I had found the use of python tutor online, and played around with some ways to debug within my own code, and also ways to slow down the process of the loops using the usleep and sleep functions to giveba delay and a kind of animation to the process of the code functioning, rather than just presenting a result in light speed.
 
 ***
 ### ex08
+Even though this YouTuber had completed this exercise. It was exponentially more difficult, in that. It does number combinations not just in 2 and 3 but from one all the way up to nine.
 
+At this point, rather than get obsessed with finishing the subject, I took the advice to move on and get the pass to move on to the next subject. I might revisit this exercise and write the code independently for a personal challenge.
 
 ***
 
