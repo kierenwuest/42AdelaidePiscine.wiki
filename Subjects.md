@@ -19,7 +19,7 @@ Here we do the same type of thing as the above exercise. Although we de-incremen
 
 ***
 ### ex03
-For this exercise we are asked to print numeral characters. Minerals in the ASCII table are not aligned with the character numbers so we can increment from 48 to 57.
+For this exercise we are asked to print numeral characters. Numerals in the ASCII table are not aligned with their character numbers so, we can increment from 48 to 57. Or use `'0`` to `'9'`.
 
 ***
 ### ex04
