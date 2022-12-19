@@ -1,6 +1,6 @@
 # C00 
 ## Summary
-The c00 subject covers the write function to print characters and integers to the output, as opposed to the commonly used printf function. It then progresses into counting functions which count through different combinations of characters and integers. Some of the catches in here are two iterate with loops and prevent duplications of characters in the requested exercises.
+The C00 subject covers the write function to print characters and integers to the output, as opposed to the commonly used printf function. It then progresses into counting functions which count through different combinations of characters and integers. Some of the catches in here are to iterate with loops and prevent duplications of characters in the requested exercises.
 
 ## Exercises
 
