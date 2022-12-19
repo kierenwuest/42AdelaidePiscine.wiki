@@ -23,7 +23,7 @@ For this exercise we are asked to print numeral characters. Numerals in the ASCI
 
 ***
 ### ex04
-In this exercise we create a Boolean type function that will identify whether a number is positive or negative and return an n or a P character. The trick here is to read the exercise closely and note that a zero should be displayed as positive.
+In this exercise we create a Boolean type function that will identify whether a number is positive or negative and return a N or a P character. The trick here is to read the exercise closely and note that a zero should be displayed as positive.
 
 ***
 ### ex05
