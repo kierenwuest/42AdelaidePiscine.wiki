@@ -11,7 +11,7 @@ You can use a loop in the main to test the function across a series of different
 
 ***
 ### ex01
-This exercise extends the right function that you just made and should return the characters of the alphabet. Those characters can be defined as their representation in the ASCII table with single quotes, or you can even use the decimal acci value. A simple while loop can be used to iterate from 97 up to 122 for the alphabet in lowercase.
+This exercise extends the write function, we just made, and should return the characters of the alphabet. Those characters can be defined as their representation in the ASCII table with single quotes `'4'`, or you can even use the decimal ascii value. A simple while loop can be used to iterate from 97 up to 122 for the alphabet in lowercase.
 
 ***
 ### ex02
