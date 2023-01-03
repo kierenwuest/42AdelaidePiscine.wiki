@@ -115,7 +115,7 @@ This uses the swap algorithm as a bubble sort. Sorting being the ultimate aim of
 
 My ft_sort_int_tab function is implementing a bubble sort algorithm, which is not the most efficient way to sort an array of integers. Quicksort or merge sort algorithms sort an array more efficiently.
 
-* ** Bubble sort **is a simple sorting algorithm that works by repeatedly iterating through the array, comparing adjacent elements, and swapping them if they are in the wrong order. It has a time complexity of O(n^2) in the worst case, which makes it less efficient than some other sorting algorithms for large arrays.
+* **Bubble sort** is a simple sorting algorithm that works by repeatedly iterating through the array, comparing adjacent elements, and swapping them if they are in the wrong order. It has a time complexity of O(n^2) in the worst case, which makes it less efficient than some other sorting algorithms for large arrays.
 
 * **Quick sort** has a time complexity of O(n*log(n)) on average, which makes it more efficient than bubble sort for large arrays. However, quicksort can have a worst-case time complexity of O(n^2), which makes it less efficient than some other sorting algorithms in the worst case.
 
