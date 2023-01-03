@@ -55,22 +55,22 @@ At this point, rather than get obsessed with finishing the subject, I took the a
 
 # C01 
 ## Summary
-
+This subject is taking us through pointers integer manipulation with division and modulus if conditions and swap algorithms.
 
 
 ## Exercises
 
 ### ex00
-
+A function that simply sets an integer to an integer value via a pointer.
 
 ***
 
 ### ex01
-
+This exercise does the same as the above but with a multitude of pointers, this is demonstrating the dereferencing principle.
 
 ***
 ### ex02
-
+This is an important exercise utilising a swap algorithm. This swap algorithm can be used to do a bubble sort, which will help in future exercises. Take note.
 
 ***
 ### ex03
