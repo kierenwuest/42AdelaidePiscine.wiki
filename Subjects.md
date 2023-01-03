@@ -55,7 +55,7 @@ At this point, rather than get obsessed with finishing the subject, I took the a
 
 # C01 
 ## Summary
-This subject is taking us through pointers integer manipulation with division and modulus if conditions and swap algorithms.
+This subject is taking us through pointers, integer manipulation with division and modulus, while loop conditions and a swap algorithm.
 
 
 ## Exercises
@@ -72,28 +72,60 @@ This exercise does the same as the above but with a multitude of pointers, this 
 ### ex02
 This is an important exercise utilising a swap algorithm. This swap algorithm can be used to do a bubble sort, which will help in future exercises. Take note.
 
+The idea is to utilise a new variable as a placeholder to hold the value of one variable, as assigning the variables can only be done one line at a time. Kinda like the old cup and balls routine. 
+
 ***
 ### ex03
-
+This introduces us to the div and mod functions, which are useful number modifiers that have extensive interesting mathematical properties, useful for manipulating variables in many different ways
 
 ***
 ### ex04
-
+This is a merging of the concepts in ex02 and ex03. 
 
 ***
 ### ex05
+Here we make our own version of `printf()` but simpler. Here I discovered that in a while loop `while (str[i] != '\0')` can be written to have the same effect as `while (str[i])` 
 
+We're taking our putchar and looping it through an array of characters. A pointer to a char variable will act like an array (as a string of characters at the memory address) so I'm using this principle.
 
 ***
 ### ex06
-
+Here we are using a loop with the same while condition to persist through the arbitrary length of string as an array of characters, until it reaches a terminating char `'\0'` (see ex05) we increment i for each loop and the return i to give us the length value as an integer.
 
 ***
 ### ex07
+In this exercise we utilise a swap algorithm on an integer array which is controlled by a size variable of the integer array. 
+The function declares three new variables:
 
+* **count:** A counter variable that is used to keep track of the current position in the array.
+* **nsize:** A variable that stores the size of the array minus 1.
+* **placeholder:** A temporary variable that is used to store a value from the array while it is being swapped with another value.
+
+
+The function then enters a loop that will run until count is less than size / 2. This ensures that the loop will only run for half of the elements in the array, since reversing the array beyond that point would result in the original order being restored.
+
+
+Inside the loop, the function swaps the value at the current position (tab[count]) with the value at the opposite position (tab[nsize]) using a temporary placeholder variable. It then increments count and decrements nsize to move to the next pair of elements to be swapped.
+
+Going back I would have liked to have used a dynamic size of array using `sizeof()`
 
 ***
 ### ex08
+This uses the swap algorithm as a bubble sort. Sorting being the ultimate aim of the game here.
+
+My ft_sort_int_tab function is implementing a bubble sort algorithm, which is not the most efficient way to sort an array of integers. Quicksort or merge sort algorithms sort an array more efficiently.
+
+* ** Bubble sort **is a simple sorting algorithm that works by repeatedly iterating through the array, comparing adjacent elements, and swapping them if they are in the wrong order. It has a time complexity of O(n^2) in the worst case, which makes it less efficient than some other sorting algorithms for large arrays.
+
+* **Quick sort** has a time complexity of O(n*log(n)) on average, which makes it more efficient than bubble sort for large arrays. However, quicksort can have a worst-case time complexity of O(n^2), which makes it less efficient than some other sorting algorithms in the worst case.
+
+* **Merge sort** has a time complexity of O(n*log(n)), which makes it more efficient than bubble sort and quicksort for large arrays. Merge sort is a stable sort, which means that the relative order of elements with equal keys is preserved.
+
+
+_Sizeof Array:_
+
+
+Size of the array is calculated as `sizeof(array) / sizeof(int)`. The sizeof(array) expression returns the total size of the array in bytes, and sizeof(int) returns the size of a single element in the array in bytes. Dividing the total size of the array by the size of a single element gives the number of elements in the array.
 
 
 ***
